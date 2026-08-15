@@ -1,3 +1,5 @@
+
+
 # infoq-minibook
 
-https://github.com/ynych/infoq-minibook-notes
+[infoq-minibook-notes](https://github.com/ynych/infoq-minibook-notes)
